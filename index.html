@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do list</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="heading">
+        <img src="https://i.pinimg.com/736x/51/81/9c/51819c0566eb155d5f90f9d4967da4ee.jpg" alt="icon">
+        <h1>To-Do list web</h1>
+    </div>
+
+    <div id="create-div">
+        <input type="text" id="input_box" placeholder="Search tast">
+        <button id="search_btn" style="width: 110px;">Search Task</button>
+        <button id="add_btn">Add Task</button>
+    </div>
+
+    <div id="task_container">
+    </div>
+
+    <!-- add task window -->  
+    <div id="main">
+        <div id="add_task_window">
+        <span class="close_btn" style="font-weight: bolder;">&times;</span>
+        <h2>Add New Task</h2>
+        <input type="text" id="taskTitle" placeholder="Task Title" /><br><br>
+        <textarea id="taskDetail" placeholder="Task Details"></textarea><br><br>
+        <button id="save_btn">Save Task</button>
+    </div>
+     </div>  
+
+    <script src="index.js"></script>
+</body>
+
+</html>
