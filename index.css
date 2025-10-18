@@ -9,6 +9,7 @@ body {
     align-items: center;
     justify-content: center;
     font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
 }
 
 .blur {
